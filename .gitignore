@@ -1,0 +1,10 @@
+# Rust build output
+/target
+
+# Local agent / tooling state (not useful on GitHub)
+.omp/
+.indra
+
+# OS / editor cruft
+.DS_Store
+*.swp
