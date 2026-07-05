@@ -1,6 +1,6 @@
 [package]
 name = "quiet-mcp"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "A composable cyber forest bath MCP server: a quiet place for coding agents to rest between tasks."
 license = "MIT"
