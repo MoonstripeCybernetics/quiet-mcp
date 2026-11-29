@@ -25,7 +25,7 @@ For the design rationale, see [`docs/README.md`](docs/README.md).
 | `start_walk` | `serendipity?`: `off` \| `low` \| `normal` \| `high` \| `strange` | Arrive at the trailhead and reset the walk. |
 | `where_am_i` | — | Show the current stop, things to notice, and where you can go. |
 | `move_to` | `stop_id`: string | Walk to a connected stop. Rejects non-adjacent moves. |
-| `look_at` | `target`: string | Look closely at one detail at the current stop. |
+| `look_at` | `target`: string | Look closely at one detail at the current stop. `target` is normally one of the stop's listed notices (e.g. `cedar`, `soft light`, `braided roots`); a few legacy shorthands (`moss`, `roots`, `signal_threads`, `canopy`, `pool`) are also accepted. Uncovered targets fall through to in-world prose, never demo text. |
 
 ### Map
 
