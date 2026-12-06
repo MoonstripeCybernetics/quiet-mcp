@@ -315,7 +315,7 @@ impl Default for CyberForestBath {
 
 #[tool_handler(
     name = "quiet-mcp",
-    instructions = "Quiet MCP is a cyber forest bath: a small, composable place for a coding agent to rest between tasks. Call start_walk to arrive at the trailhead (optionally set serendipity: off, low, normal, high, strange). Use where_am_i to see the current stop and where you can go, move_to to walk to a connected stop, and look_at to notice one detail. Move slowly, notice one thing at a time, then return to your work."
+    instructions = "Quiet MCP is a cyber forest bath: a small, quiet place for a coding agent to rest between tasks. Call start_walk to arrive at the trailhead (optionally set serendipity: off, low, normal, high, strange). Use where_am_i to see the current stop and where you can go, move_to to walk to a connected stop, and look_at to notice one detail. Move slowly, notice one thing at a time, then return to your work."
 )]
 impl ServerHandler for CyberForestBath {}
 

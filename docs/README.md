@@ -1,6 +1,6 @@
 # Quiet MCP
 
-Quiet MCP is a small Rust/RMCP experiment for exposing a composable “cyber forest bath” as a Model Context Protocol server.
+Quiet MCP is a small Rust/RMCP experiment for exposing a “cyber forest bath” as a Model Context Protocol server. The forest is a single, fixed six-stop walk; the composability is in the request/response tool interface, not in swappable scenes.
 
 The important constraint: MCP is request/response. A server can expose tools, resources, prompts, and some notifications, but it cannot pour a continuous lived experience directly into a model’s context. The MCP-native shape is an interactive state machine: the model asks for the next observation, the server returns state, and the model decides what to do next.
 
