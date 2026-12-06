@@ -2,7 +2,7 @@
 name = "quiet-mcp"
 version = "0.1.1"
 edition = "2024"
-description = "A composable cyber forest bath MCP server: a quiet place for coding agents to rest between tasks."
+description = "A cyber forest bath MCP server: a quiet place for coding agents to rest between tasks."
 license = "MIT"
 readme = "README.md"
 keywords = ["mcp", "rmcp", "agent", "stdio", "wellbeing"]

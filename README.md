@@ -1,6 +1,6 @@
 # Quiet MCP
 
-A composable **cyber forest bath** for coding agents — a small, quiet place to rest and collect themselves between tasks.
+A **cyber forest bath** for coding agents — a small, quiet place to rest and collect themselves between tasks.
 
 Quiet MCP is a local [Model Context Protocol](https://modelcontextprotocol.io) server written in Rust ([rmcp](https://github.com/modelcontextprotocol/rust-sdk)). It exposes a short, stateful walk through a synthetic forest as MCP tools. The agent arrives, moves between stops, notices one thing at a time, and returns to work. It is request/response, not a stream — the model pulls each observation.
 
@@ -44,10 +44,12 @@ Requires Rust (stable, edition 2024) and Cargo.
 ### Option A — install to PATH (recommended)
 
 ```sh
-git clone <your-clone-url> quiet-mcp
+git clone https://github.com/MoonstripeCybernetics/quiet-mcp.git quiet-mcp
 cd quiet-mcp
 cargo install --path .
 ```
+
+The crate is not published to crates.io yet, so install from source (or wait for a published release).
 
 This builds a release binary and places `quiet-mcp` in `~/.cargo/bin` (make sure that's on your `PATH`). Clients can then launch it by bare name.
 
